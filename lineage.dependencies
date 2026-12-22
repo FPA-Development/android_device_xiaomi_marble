@@ -2,5 +2,17 @@
   {
     "repository": "android_device_xiaomi_sm8450-common",
     "target_path": "device/xiaomi/sm8450-common"
+  },
+  {
+    "remote": "github",
+    "repository": "FPA-Development/device_xiaomi_miuicamera-marble",
+    "target_path": "device/xiaomi/miuicamera-marble",
+    "branch": "cnb"
+  },
+  {
+    "remote": "github",
+    "repository": "FPA-Development/vendor_xiaomi_miuicamera-marble",
+    "target_path": "vendor/xiaomi/miuicamera-marble",
+    "branch": "cnb"
   }
 ]
